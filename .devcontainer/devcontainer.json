@@ -1,0 +1,10 @@
+{
+    "name": "Go Learning",
+    "image": "mcr.microsoft.com/devcontainers/go:1.23",
+    "customizations": {
+        "jetbrains": {
+            "backend": "GoLand"
+        }
+    },
+    "postCreateCommand": "go version"
+}
